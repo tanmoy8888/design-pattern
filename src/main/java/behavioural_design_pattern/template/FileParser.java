@@ -2,7 +2,7 @@ package behavioural_design_pattern.template;
 
 public abstract class FileParser {
 
-    FileParser(){
+    public void dataParser(){
         openFile();
         parsingFile();
         closeFile();
@@ -16,5 +16,5 @@ public abstract class FileParser {
     }
 
     public abstract void parsingFile();
-        
+
 }
